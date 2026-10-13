@@ -7,7 +7,7 @@
 **Arquitetura, integração e controle operacional em uma solução desktop.**
 
 <img
-  src="./assets/ubidarpio-banner-tech.png"
+  src="Sistema UbiDarpio Conectado.png"
   width="100%"
   alt="Banner tecnológico UbiDarpio"
 />

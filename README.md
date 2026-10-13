@@ -7,14 +7,9 @@
 **Arquitetura, integração e controle operacional em uma solução desktop.**
 
 <img
-  src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0B0F19,20:111827,45:1F2937,75:E63946,100:F4B400&text=UBIDARPIO&fontColor=FFFFFF&stroke=FFFFFF&fontSize=58&animation=fadeIn&desc=SOFTWARE%20ARCHITECTURE%20%20•%20%20JAVA%20%20•%20%20JAVAFX%20%20•%20%20REST%20API%20%20•%20%20WEBSOCKET%20%20•%20%20MYSQL&descAlignY=70&descSize=16"
+  src="./assets/ubidarpio-banner-tech.png"
   width="100%"
   alt="Banner tecnológico UbiDarpio"
-/>
-
-<img
-  src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=2800&pause=900&color=F4B400&center=true&vCenter=true&width=1000&lines=Sistema+desktop+para+hamburguerias;Atendimento%2C+cozinha+e+gest%C3%A3o+em+tempo+real;Java+%7C+JavaFX+%7C+MySQL+%7C+REST+API+%7C+WebSocket;Tecnologia+que+conecta+cada+pedido"
-  alt="Typing SVG"
 />
 
 <br>
@@ -227,7 +222,7 @@ Somos uma equipe focada em transformar conceitos acadêmicos em uma solução pr
 <img
   src="https://github.com/user-attachments/assets/16f52fb3-5fa1-4c23-b4fa-5ecd863e1c65"
   alt="Equipe de desenvolvimento do UbiDarpio"
-  width="480"
+  width="700"
 />
 
 <br><br>

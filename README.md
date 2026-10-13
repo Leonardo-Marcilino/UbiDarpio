@@ -1,259 +1,103 @@
 <div align="center">
 
-# UbiDarpio
-
-### SISTEMA DE GESTÃO INTELIGENTE PARA HAMBURGUERIAS
-
-**Arquitetura, integração e controle operacional em uma solução desktop.**
-
-
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:161B22,65:1F2937,85:E63946,100:F4B400&height=200&section=header&text=UBIDARPIO&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20JAVA%20%7C%20API%20REST%20%7C%20WEBSOCKET&descAlignY=63&descSize=13"
-  width="100%"
-  alt="Banner tecnológico UbiDarpio"
-/>
+<img src="assets/ubidarpio-banner.svg" alt="UbiDarpio: gestão inteligente para hamburguerias" width="100%" />
 
 <br>
 
-<img src="https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-F4B400?style=for-the-badge&labelColor=0D1117" alt="Status" />
-<img src="https://img.shields.io/badge/VERSÃO-MVP%201.0-E63946?style=for-the-badge&labelColor=0D1117" alt="Versão" />
-<img src="https://img.shields.io/badge/ARQUITETURA-MVC-1F2937?style=for-the-badge&labelColor=0D1117" alt="Arquitetura MVC" />
-<img src="https://img.shields.io/badge/COMUNICAÇÃO-REST%20API%20%2B%20WEBSOCKET-161B22?style=for-the-badge&labelColor=E63946" alt="Comunicação" />
+<img src="https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-F4B400?style=for-the-badge&labelColor=111827" alt="Em desenvolvimento" />
+<img src="https://img.shields.io/badge/VERS%C3%83O-MVP%201.1-E63946?style=for-the-badge&labelColor=111827" alt="MVP 1.1" />
+<img src="https://img.shields.io/badge/ARQUITETURA-MVC%20%2B%20API-334155?style=for-the-badge&labelColor=111827" alt="MVC e API" />
 
-<br><br>
+### Três desenvolvedores. Uma visão. Uma solução.
 
-**Do balcão à cozinha. Tudo conectado por software.**
+**Do balcão à cozinha. Tudo conectado.**
 
 </div>
 
 ---
 
-## <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/cpu.svg" width="20" alt=""/> Visão Geral
+## Sobre o projeto
 
-O **UbiDarpio** é um sistema desktop desenvolvido para **gerenciamento de pedidos em hamburguerias**, com foco em **organização operacional, integração entre setores e processamento em tempo real**.
+O **UbiDarpio** é um sistema **desktop de gestão de pedidos para hamburguerias**, desenvolvido como projeto acadêmico. Seu objetivo é facilitar a operação no balcão e a comunicação com a cozinha por meio de uma interface moderna e de um servidor centralizado.
 
-A proposta do projeto é transformar o fluxo interno do estabelecimento em uma solução tecnológica estruturada, conectando:
+Na **V1 (MVP)**, o atendente registra os itens e observações do cliente e confirma manualmente o pagamento. Só então o pedido é enviado ao **UbiChef (KDS)**, que exibe a fila de preparo e atualiza seu status até a retirada.
 
-- **Atendimento no balcão**
-- **Gerenciamento de produtos**
-- **Registro de pedidos**
-- **Confirmação de pagamentos**
-- **Comunicação com a cozinha**
-- **Atualização de status em tempo real**
+> **Propósito:** transformar conhecimentos de Java, orientação a objetos e arquitetura MVC em uma solução realista, organizada e integrada.
 
-O sistema será construído com **Java**, **JavaFX**, **MySQL**, **JDBC**, **API REST** e **WebSocket**, seguindo uma abordagem baseada em **MVC**, **Service** e **DAO**.
+## Fluxo da operação
 
----
+<div align="center">
 
-## <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/briefcase-business.svg" width="20" alt=""/> Objetivo do Projeto
+`CLIENTE` → `ATENDIMENTO` → `PAGAMENTO CONFIRMADO` → `API` → `UBICHEF` → `RETIRADA`
 
-Desenvolver uma aplicação desktop capaz de **centralizar o fluxo operacional de uma hamburgueria**, oferecendo uma experiência mais eficiente para atendimento e cozinha.
-
-O UbiDarpio busca unir:
-
-- **Tecnologia**
-- **Usabilidade**
-- **Eficiência**
-- **Organização**
-- **Integração entre módulos**
-
-Trata-se de um projeto acadêmico com foco em aplicação prática de conceitos de:
-
-- Programação Orientada a Objetos
-- Engenharia de Software
-- Banco de Dados
-- Arquitetura de Sistemas
-- Integração Cliente-Servidor
-
----
-
-## <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/workflow.svg" width="20" alt=""/> Fluxo Operacional
-
-```mermaid
-flowchart LR
-    A["Cliente realiza o pedido"] --> B["Atendimento registra no UbiDarpio"]
-    B --> C["Pagamento é confirmado"]
-    C --> D["Servidor processa e salva o pedido"]
-    D --> E["UbiChef recebe o pedido em tempo real"]
-    E --> F["Cozinha prepara e altera o status"]
-    F --> G["Pedido finalizado e liberado para retirada"]
-
-    style A fill:#1F2937,stroke:#F4B400,color:#FFFFFF
-    style B fill:#E63946,stroke:#E63946,color:#FFFFFF
-    style C fill:#F4B400,stroke:#F4B400,color:#111111
-    style D fill:#161B22,stroke:#58A6FF,color:#FFFFFF
-    style E fill:#1F2937,stroke:#E63946,color:#FFFFFF
-    style F fill:#161B22,stroke:#F4B400,color:#FFFFFF
-    style G fill:#0D1117,stroke:#58A6FF,color:#FFFFFF
-```
-
----
-
-## <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/network.svg" width="20" alt=""/> Arquitetura do Sistema
-
-O projeto utiliza **servidor centralizado**, permitindo que o módulo de atendimento e o módulo da cozinha funcionem de forma integrada.
-
-```mermaid
-flowchart TD
-    A["UbiDarpio | Atendimento (JavaFX)"]
-    B["Servidor Java | API REST"]
-    C["WebSocket | Eventos em tempo real"]
-    D[("MySQL | Banco de Dados")]
-    E["UbiChef | Cozinha (JavaFX)"]
-
-    A <-->|HTTP / JSON| B
-    B <-->|JDBC| D
-    B --> C
-    C --> E
-    E -->|Atualização de status| B
-
-    style A fill:#1F2937,stroke:#F4B400,color:#FFFFFF
-    style B fill:#E63946,stroke:#E63946,color:#FFFFFF
-    style C fill:#F4B400,stroke:#F4B400,color:#111111
-    style D fill:#161B22,stroke:#58A6FF,color:#FFFFFF
-    style E fill:#1F2937,stroke:#E63946,color:#FFFFFF
-```
-
-### Estrutura conceitual
-- **Front-end Desktop:** JavaFX
-- **Back-end:** Servidor Java
-- **Persistência:** MySQL + JDBC
-- **Comunicação:** REST API + WebSocket
-- **Padrão arquitetural:** MVC + Service + DAO
-
----
-
-## <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/layers-3.svg" width="20" alt=""/> Módulos do Sistema
+</div>
 
 | Módulo | Responsabilidade |
-|---|---|
-| **Autenticação** | Acesso ao sistema por login de administrador |
-| **Produtos** | Cadastro, consulta, edição e desativação de itens do cardápio |
-| **Pedidos** | Registro e gerenciamento dos pedidos realizados no balcão |
-| **Pagamentos** | Confirmação manual de pagamento |
-| **UbiChef** | Exibição dos pedidos na cozinha em tempo real |
-| **Status dos Pedidos** | Controle de preparo e finalização |
-| **Histórico** | Consulta e rastreio de pedidos concluídos |
-| **Banco de Dados** | Persistência de usuários, produtos, pedidos e pagamentos |
+|:--|:--|
+| **Atendimento** | Registrar pedidos, quantidades, observações e confirmação de pagamento |
+| **Cardápio** | Cadastrar, consultar, atualizar e desativar produtos |
+| **UbiChef (KDS)** | Receber pedidos liberados e acompanhar a preparação em tempo real |
+| **Histórico** | Consultar pedidos e suas situações |
+| **Administração** | Acesso único de administrador na V1 |
 
----
-
-## <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/box.svg" width="20" alt=""/> Funcionalidades da V1
-
-- Login no sistema
-- Tela principal de navegação
-- Cadastro de produtos
-- Consulta de produtos
-- Edição de produtos
-- Desativação de produtos
-- Registro de pedidos
-- Observações no pedido
-- Confirmação manual de pagamento
-- Envio do pedido para a cozinha
-- Atualização de status no UbiChef
-- Histórico de pedidos
-- Integração com banco de dados MySQL
-
----
-
-## <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/folder-tree.svg" width="20" alt=""/> Organização do Projeto
-
-```text
-ubidarpio/
-├── model/
-├── view/
-├── controller/
-├── service/
-├── dao/
-├── config/
-├── api/
-└── database/
-```
-
-### Camadas
-| Camada | Função |
-|---|---|
-| **Model** | Representa os dados do sistema |
-| **View** | Interface gráfica em JavaFX |
-| **Controller** | Faz a ligação entre interface e lógica |
-| **Service** | Aplica regras de negócio |
-| **DAO** | Realiza acesso ao banco de dados |
-| **API** | Expõe rotas e integração cliente-servidor |
-| **Config** | Centraliza configurações do sistema |
-
----
-
-## <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/code-xml.svg" width="20" alt=""/> Stack Tecnológica
-
-### Linguagem, Interface e Persistência
-
-<img src="https://img.shields.io/badge/JAVA-E63946?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/JAVAFX-F4B400?style=for-the-badge&logoColor=black" alt="JavaFX"/>
-<img src="https://img.shields.io/badge/MYSQL-1F2937?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-<img src="https://img.shields.io/badge/JDBC-161B22?style=for-the-badge&labelColor=E63946" alt="JDBC"/>
-
-### Arquitetura e Comunicação
-
-<img src="https://img.shields.io/badge/MVC-E63946?style=for-the-badge" alt="MVC"/>
-<img src="https://img.shields.io/badge/SERVICE-F4B400?style=for-the-badge&labelColor=1F2937" alt="Service"/>
-<img src="https://img.shields.io/badge/DAO-161B22?style=for-the-badge&labelColor=F4B400" alt="DAO"/>
-<img src="https://img.shields.io/badge/REST%20API-1F2937?style=for-the-badge&labelColor=E63946" alt="REST API"/>
-<img src="https://img.shields.io/badge/WEBSOCKET-F4B400?style=for-the-badge&labelColor=161B22" alt="WebSocket"/>
-
-### Ferramentas
-
-<img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-<img src="https://img.shields.io/badge/TRELLO-0052CC?style=for-the-badge&logo=trello&logoColor=white" alt="Trello"/>
-
----
-
-## <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/users-round.svg" width="20" alt=""/> Equipe de Desenvolvimento
+## Arquitetura e tecnologias
 
 <div align="center">
 
-### Gabriel | Vitória | Léo
-
-**Três desenvolvedores. Uma visão. Uma solução.**
-
-Somos uma equipe focada em transformar conceitos acadêmicos em uma solução prática, organizada e tecnicamente bem estruturada.
-
-<img
-  src="https://github.com/user-attachments/assets/16f52fb3-5fa1-4c23-b4fa-5ecd863e1c65"
-  alt="Equipe de desenvolvimento do UbiDarpio"
-  width="480"
-/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/GABRIEL-DESENVOLVEDOR-E63946?style=for-the-badge&labelColor=0D1117" alt="Gabriel"/>
-<img src="https://img.shields.io/badge/VITÓRIA-DESENVOLVEDORA-F4B400?style=for-the-badge&labelColor=0D1117" alt="Vitória"/>
-<img src="https://img.shields.io/badge/LÉO-DESENVOLVEDOR-E63946?style=for-the-badge&labelColor=0D1117" alt="Léo"/>
+<img src="https://img.shields.io/badge/Java-E63946?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/JavaFX-F4B400?style=for-the-badge&logoColor=black" alt="JavaFX" />
+<img src="https://img.shields.io/badge/MySQL-111827?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/MVC-26384B?style=for-the-badge" alt="MVC" />
+<img src="https://img.shields.io/badge/REST_API-E63946?style=for-the-badge" alt="API REST" />
+<img src="https://img.shields.io/badge/WebSocket-F4B400?style=for-the-badge&logoColor=black" alt="WebSocket" />
+<img src="https://img.shields.io/badge/JDBC-111827?style=for-the-badge" alt="JDBC" />
 
 </div>
 
----
+```text
+JavaFX (Balcão)                  JavaFX (UbiChef / KDS)
+        |                                  |
+        +--------- REST + WebSocket -------+
+                           |
+                     Servidor Java
+                MVC + Service + DAO
+                           |
+                         JDBC
+                           |
+                         MySQL
+```
 
-## <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/flag.svg" width="20" alt=""/> Missão do Projeto
+**Padrão de integração:** os campos JSON e os atributos Java correspondentes usam os mesmos nomes em `camelCase`, conforme o contrato da API.
 
-Desenvolver uma solução que una **tecnologia, usabilidade e eficiência operacional**, conectando atendimento, cozinha e gestão em uma única plataforma.
+**Escopo futuro:** cardápio online **UbiOrder**, integração com plataformas externas e módulo **UbiDelivery**. Esses recursos não fazem parte do MVP inicial.
 
-### Direcionamento
-- **Planejar com clareza**
-- **Desenvolver com organização**
-- **Integrar com qualidade**
-- **Evoluir com consistência**
+## Equipe de desenvolvimento
+
+<div align="center">
+
+### Gabriel • Vitória • Léo
+
+**Planejamos. Desenvolvemos. Evoluímos.**
+
+<img src="https://github.com/user-attachments/assets/16f52fb3-5fa1-4c23-b4fa-5ecd863e1c65" alt="Gabriel, Vitória e Léo — equipe do UbiDarpio" width="480" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/EQUIPE-03%20DESENVOLVEDORES-E63946?style=for-the-badge&labelColor=111827" alt="Três desenvolvedores" />
+<img src="https://img.shields.io/badge/ENTREGA-03.12.2026-F4B400?style=for-the-badge&labelColor=111827" alt="Entrega em 3 de dezembro de 2026" />
+
+</div>
+
+## Nossa missão
+
+Criar uma solução que una **tecnologia, usabilidade e eficiência operacional**, aplicando conhecimentos acadêmicos a um fluxo real de atendimento e preparo de pedidos.
 
 ---
 
 <div align="center">
 
-## UbiDarpio
+**UbiDarpio — Tecnologia que conecta cada pedido.**
 
-**Tecnologia que conecta cada pedido.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E63946,50:1F2937,100:F4B400&height=110&section=footer" width="100%" alt="Rodapé"/>
-
-<sub>UbiDarpio © 2026 | Desenvolvido por Gabriel, Vitória e Léo</sub>
+<sub>UbiDarpio © 2026 · Desenvolvido por Gabriel, Vitória e Léo</sub>
 
 </div>

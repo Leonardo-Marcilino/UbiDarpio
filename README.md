@@ -6,7 +6,7 @@
 
 **Arquitetura, integração e controle operacional em uma solução desktop.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:161B22,65:1F2937,85:E63946,100:F4B400&height=160&section=header&text=UBIDARPIO&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%" alt="Banner UbiDarpio"/>
+<img src=""/>
 
 <br>
 

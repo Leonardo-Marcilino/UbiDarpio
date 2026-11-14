@@ -1,13 +1,13 @@
 
 package app;
 
+import java.io.File;
+
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
-
-import java.io.File;
 
 public class UbiDarpioApp extends Application {
 
@@ -29,5 +29,3 @@ public class UbiDarpioApp extends Application {
         launch(args);
     }
 }
-
-//mvn clean javafx:run - para aparecer o javafx

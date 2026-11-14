@@ -1,37 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<!--
-  Copyright (c) 2015, 2019, Gluon and/or its affiliates.
-  All rights reserved. Use is subject to license terms.
-
-  This file is available and licensed under the following license:
-
-  Redistribution and use in source and binary forms, with or without
-  modification, are permitted provided that the following conditions
-  are met:
-
-  - Redistributions of source code must retain the above copyright
-    notice, this list of conditions and the following disclaimer.
-  - Redistributions in binary form must reproduce the above copyright
-    notice, this list of conditions and the following disclaimer in
-    the documentation and/or other materials provided with the distribution.
-  - Neither the name of Oracle Corporation nor the names of its
-    contributors may be used to endorse or promote products derived
-    from this software without specific prior written permission.
-
-  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-  "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-  LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-  A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-  OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-  SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-  LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
--->
-
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.Label?>
@@ -45,93 +13,228 @@
 <?import javafx.scene.shape.Rectangle?>
 <?import javafx.scene.text.Font?>
 
-<VBox prefHeight="900.0" prefWidth="1500.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
-  <children>
-    <AnchorPane maxHeight="-1.0" maxWidth="-1.0" prefHeight="-1.0" prefWidth="-1.0" VBox.vgrow="ALWAYS">
-      <children>
-            <HBox prefHeight="900.0" prefWidth="1500.0">
-               <children>
-                  <AnchorPane prefHeight="900.0" prefWidth="870.0" style="-fx-background-color: #3B211A;">
-                     <children>
-                        <ImageView fitHeight="900.0" fitWidth="870.0" pickOnBounds="true">
-                           <image>
-                              <Image url="@../../assets/hamburguer-login.png.png" />
-                           </image>
-                        </ImageView>
-                        <Rectangle arcHeight="5.0" arcWidth="5.0" height="900.0" opacity="0.4" stroke="BLACK" strokeType="INSIDE" width="870.0" />
-                        <Label layoutX="70.0" layoutY="748.0" prefWidth="730.0" text="Atendimento ágil • Cozinha conectada • Gestão simples" textFill="WHITE" wrapText="true">
-                           <font>
-                              <Font size="24.0" />
-                           </font>
-                        </Label>
-                        <Label layoutX="70.0" layoutY="23.0" style="-fx-font-weight: bold; -fx-font-size: 80; -fx-text-fill: #FFFFFF;" text="Ubi" textFill="WHITE">
-                           <font>
-                              <Font size="65.0" />
-                           </font>
-                        </Label>
-                        <Label layoutX="194.0" layoutY="24.0" style="-fx-font-weight: bold; -fx-font-size: 80; -fx-text-fill: #ff0015;" text="Dárpio" textFill="#ff0015">
-                           <font>
-                              <Font size="65.0" />
-                           </font>
-                        </Label>
-                        <Label layoutX="79.0" layoutY="125.0" prefWidth="730.0" text="Pedidos em tempo real para hamburguerias" textFill="WHITE" wrapText="true">
-                           <font>
-                              <Font size="28.0" />
-                           </font>
-                        </Label>
-                        <Label layoutX="70.0" layoutY="598.0" prefWidth="730.0" style="-fx-font-weight: bold;" text="Hambúrgueres que" textFill="WHITE" wrapText="true">
-                           <font>
-                              <Font size="60.0" />
-                           </font>
-                        </Label>
-                        <Label layoutX="70.0" layoutY="613.0" prefHeight="170.0" prefWidth="730.0" style="-fx-font-weight: bold;" text="conectam pessoas" textFill="WHITE" wrapText="true">
-                           <font>
-                              <Font size="60.0" />
-                           </font>
-                        </Label>
-                     </children>
-                  </AnchorPane>
-                  <AnchorPane prefHeight="900.0" prefWidth="630.0" style="-fx-background-color: #FFF8ED;">
-                     <children>
-                        <VBox layoutX="75.0" layoutY="150.0" prefHeight="600.0" prefWidth="480.0" spacing="18.0">
-                           <children>
-                              <Label style="-fx-text-fill: #242328;" text="Olá!">
-                                 <font>
-                                    <Font name="System Bold" size="60.0" />
-                                 </font>
-                              </Label>
-                              <Label text="Acesso do administrador" textFill="#85838b">
-                                 <font>
-                                    <Font size="25.0" />
-                                 </font>
-                                 <VBox.margin>
-                                    <Insets top="-20.0" />
-                                 </VBox.margin>
-                              </Label>
-                              <Label style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #242328;" text="Usuário">
-                                 <VBox.margin>
-                                    <Insets top="50.0" />
-                                 </VBox.margin>
-                              </Label>
-                              <TextField maxWidth="480.0" minHeight="55.0" prefHeight="72.0" prefWidth="480.0" promptText="Digite seu usuário" style="-fx-background-color: #FFFFFF; -fx-background-radius: 14; -fx-border-color: #DEDAD8; -fx-border-radius: 14; -fx-border-width: 1; -fx-font-size: 21; -fx-padding: 0 12 0 12;">
-                                 <font>
-                                    <Font size="21.0" />
-                                 </font>
-                              </TextField>
-                              <Label style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #242328;" text="Senha" />
-                              <PasswordField maxWidth="480.0" minHeight="55.0" prefHeight="72.0" prefWidth="480.0" promptText="Digite sua senha" style="-fx-background-color: #FFFFFF; -fx-background-radius: 14; -fx-border-color: #DEDAD8; -fx-border-radius: 14; -fx-border-width: 1; -fx-font-size: 21px; -fx-padding: 0 12 0 12;" />
-                              <Button maxWidth="480.0" mnemonicParsing="false" prefHeight="78.0" prefWidth="480.0" style="-fx-background-color: #ff0015; -fx-text-fill: white; -fx-font-size: 25px; -fx-font-weight: bold; -fx-background-radius: 14px; -fx-cursor: hand;" text="Entrar →">
-                                 <VBox.margin>
-                                    <Insets top="30.0" />
-                                 </VBox.margin>
-                              </Button>
-                           </children>
-                        </VBox>
-                     </children>
-                  </AnchorPane>
-               </children>
-            </HBox>
-      </children>
-    </AnchorPane>
-  </children>
+<VBox prefHeight="750.0"
+      prefWidth="1300.0"
+      minHeight="650.0"
+      minWidth="1000.0"
+      xmlns="http://javafx.com/javafx/26"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.LoginController">
+
+    <children>
+        <AnchorPane maxHeight="-1.0"
+                    maxWidth="-1.0"
+                    prefHeight="-1.0"
+                    prefWidth="-1.0"
+                    VBox.vgrow="ALWAYS">
+
+            <children>
+                <HBox prefHeight="750.0"
+                      prefWidth="1300.0"
+                      AnchorPane.topAnchor="0.0"
+                      AnchorPane.bottomAnchor="0.0"
+                      AnchorPane.leftAnchor="0.0"
+                      AnchorPane.rightAnchor="0.0">
+
+                    <children>
+
+                        <!-- PAINEL ESQUERDO -->
+                        <AnchorPane prefHeight="750.0"
+                                    prefWidth="754.0"
+                                    minWidth="0.0"
+                                    HBox.hgrow="ALWAYS"
+                                    style="-fx-background-color: #3B211A;">
+
+                            <children>
+
+                                <ImageView fitHeight="750.0"
+                                           fitWidth="754.0"
+                                           pickOnBounds="true"
+                                           preserveRatio="false"
+                                           AnchorPane.topAnchor="0.0"
+                                           AnchorPane.bottomAnchor="0.0"
+                                           AnchorPane.leftAnchor="0.0"
+                                           AnchorPane.rightAnchor="0.0">
+                                    <image>
+                                        <Image url="@../../assets/hamburguer-login.png.png"/>
+                                    </image>
+                                </ImageView>
+
+                                <Rectangle width="754.0"
+                                           height="750.0"
+                                           arcHeight="5.0"
+                                           arcWidth="5.0"
+                                           opacity="0.4"
+                                           stroke="BLACK"
+                                           strokeType="INSIDE"
+                                           AnchorPane.topAnchor="0.0"
+                                           AnchorPane.bottomAnchor="0.0"
+                                           AnchorPane.leftAnchor="0.0"
+                                           AnchorPane.rightAnchor="0.0"/>
+
+                                <Label layoutX="55.0"
+                                       layoutY="625.0"
+                                       prefWidth="650.0"
+                                       text="Atendimento ágil • Cozinha conectada • Gestão simples"
+                                       textFill="WHITE"
+                                       wrapText="true">
+                                    <font>
+                                        <Font size="19.0"/>
+                                    </font>
+                                </Label>
+
+                                <Label layoutX="55.0"
+                                       layoutY="25.0"
+                                       text="Ubi"
+                                       textFill="WHITE"
+                                       style="-fx-font-weight: bold;">
+                                    <font>
+                                        <Font size="58.0"/>
+                                    </font>
+                                </Label>
+
+                                <Label layoutX="166.0"
+                                       layoutY="26.0"
+                                       text="Dárpio"
+                                       textFill="#ff0015"
+                                       style="-fx-font-weight: bold;">
+                                    <font>
+                                        <Font size="58.0"/>
+                                    </font>
+                                </Label>
+
+                                <Label layoutX="60.0"
+                                       layoutY="112.0"
+                                       prefWidth="650.0"
+                                       text="Pedidos em tempo real para hamburguerias"
+                                       textFill="WHITE"
+                                       wrapText="true">
+                                    <font>
+                                        <Font size="23.0"/>
+                                    </font>
+                                </Label>
+
+                                <Label layoutX="55.0"
+                                       layoutY="495.0"
+                                       prefWidth="650.0"
+                                       text="Hambúrgueres que"
+                                       textFill="WHITE"
+                                       wrapText="true"
+                                       style="-fx-font-weight: bold;">
+                                    <font>
+                                        <Font size="49.0"/>
+                                    </font>
+                                </Label>
+
+                                <Label layoutX="55.0"
+                                       layoutY="555.0"
+                                       prefWidth="650.0"
+                                       text="conectam pessoas"
+                                       textFill="WHITE"
+                                       wrapText="true"
+                                       style="-fx-font-weight: bold;">
+                                    <font>
+                                        <Font size="49.0"/>
+                                    </font>
+                                </Label>
+
+                            </children>
+                        </AnchorPane>
+
+                        <!-- PAINEL DIREITO -->
+                        <AnchorPane prefHeight="750.0"
+                                    prefWidth="546.0"
+                                    minWidth="0.0"
+                                    style="-fx-background-color: #FFF8ED;">
+
+                            <children>
+
+                                <VBox layoutX="53.0"
+                                      layoutY="105.0"
+                                      prefHeight="540.0"
+                                      prefWidth="440.0"
+                                      maxWidth="440.0"
+                                      spacing="14.0"
+                                      AnchorPane.leftAnchor="53.0"
+                                      AnchorPane.rightAnchor="53.0"
+                                      AnchorPane.topAnchor="105.0">
+
+                                    <children>
+
+                                        <Label text="Olá!"
+                                               style="-fx-text-fill: #242328;">
+                                            <font>
+                                                <Font name="System Bold" size="49.0"/>
+                                            </font>
+                                        </Label>
+
+                                        <Label text="Acesso do administrador"
+                                               textFill="#85838b">
+                                            <font>
+                                                <Font size="21.0"/>
+                                            </font>
+                                            <VBox.margin>
+                                                <Insets top="-17.0"/>
+                                            </VBox.margin>
+                                        </Label>
+
+                                        <Label text="E-mail"
+                                               style="-fx-font-size: 19px; -fx-font-weight: bold; -fx-text-fill: #242328;">
+                                            <VBox.margin>
+                                                <Insets top="35.0"/>
+                                            </VBox.margin>
+                                        </Label>
+
+                                        <TextField fx:id="campoEmail"
+                                                   maxWidth="440.0"
+                                                   minHeight="50.0"
+                                                   prefHeight="58.0"
+                                                   prefWidth="440.0"
+                                                   promptText="Digite seu e-mail"
+                                                   style="-fx-background-color: #FFFFFF; -fx-background-radius: 14; -fx-border-color: #DEDAD8; -fx-border-radius: 14; -fx-border-width: 1; -fx-font-size: 18px; -fx-padding: 0 12 0 12;">
+                                            <font>
+                                                <Font size="18.0"/>
+                                            </font>
+                                        </TextField>
+
+                                        <Label text="Senha"
+                                               style="-fx-font-size: 19px; -fx-font-weight: bold; -fx-text-fill: #242328;"/>
+
+                                        <PasswordField fx:id="campoSenha"
+                                                       maxWidth="440.0"
+                                                       minHeight="50.0"
+                                                       prefHeight="58.0"
+                                                       prefWidth="440.0"
+                                                       promptText="Digite sua senha"
+                                                       style="-fx-background-color: #FFFFFF; -fx-background-radius: 14; -fx-border-color: #DEDAD8; -fx-border-radius: 14; -fx-border-width: 1; -fx-font-size: 18px; -fx-padding: 0 12 0 12;"/>
+
+                                        <Button maxWidth="440.0"
+                                                mnemonicParsing="false"
+                                                onAction="#entrar"
+                                                prefHeight="64.0"
+                                                prefWidth="440.0"
+                                                style="-fx-background-color: #ff0015; -fx-text-fill: white; -fx-font-size: 21px; -fx-font-weight: bold; -fx-background-radius: 14px; -fx-cursor: hand;"
+                                                text="Entrar →">
+
+                                            <VBox.margin>
+                                                <Insets top="20.0"/>
+                                            </VBox.margin>
+                                        </Button>
+
+                                        <Label fx:id="mensagem"
+                                               text=""
+                                               style="-fx-font-size: 15px; -fx-text-fill: #E63946;"
+                                               wrapText="true"/>
+
+                                    </children>
+                                </VBox>
+
+                            </children>
+                        </AnchorPane>
+
+                    </children>
+                </HBox>
+            </children>
+        </AnchorPane>
+    </children>
 </VBox>

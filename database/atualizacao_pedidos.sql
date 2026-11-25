@@ -1,0 +1,3 @@
+ALTER TABLE pedidos
+ADD COLUMN nome_cliente VARCHAR(100) NULL,
+ADD COLUMN observacao TEXT NULL;

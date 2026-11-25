@@ -28,3 +28,19 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+# Arquivos gerados pelo Maven
+target/
+**/target/
+
+# Configurações locais da IDE
+.idea/
+*.iml
+
+# Arquivos temporários
+*.class
+*.log
+
+# Arquivos locais (não sobem para o GitHub)
+.contexto/
+contratoAPI/

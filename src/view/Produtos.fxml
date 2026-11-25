@@ -70,6 +70,7 @@
             </padding>
 
             <Button text="▦   Atendimento"
+                    onAction="#abrirAtendimento"
                     maxWidth="Infinity"
                     style="-fx-background-color: transparent; -fx-text-fill: #555555; -fx-font-size: 16px; -fx-font-weight: bold; -fx-alignment: CENTER_LEFT; -fx-padding: 15;"/>
 
@@ -78,6 +79,7 @@
                     style="-fx-background-color: #E63946; -fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold; -fx-background-radius: 15; -fx-alignment: CENTER_LEFT; -fx-padding: 15;"/>
 
             <Button text="♟   UbiChef"
+                    onAction="#abrirUbiChef"
                     maxWidth="Infinity"
                     style="-fx-background-color: transparent; -fx-text-fill: #555555; -fx-font-size: 16px; -fx-font-weight: bold; -fx-alignment: CENTER_LEFT; -fx-padding: 15;"/>
 

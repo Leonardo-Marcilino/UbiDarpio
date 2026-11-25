@@ -15,6 +15,12 @@ public class ConexaoDB {
     private static final String SENHA = "";
 
     public static Connection conectar() throws SQLException {
+
+        // Modo de teste: usa o banco falso em memória (ver UbiDarpioMock)
+        if (Boolean.getBoolean("ubidarpio.mock")) {
+            return BancoMock.conectar();
+        }
+
         return DriverManager.getConnection(URL, USUARIO, SENHA);
     }
 }

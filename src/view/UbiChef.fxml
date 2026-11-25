@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane
+    prefHeight="750.0"
+    prefWidth="1300.0"
+    minHeight="650.0"
+    minWidth="1000.0"
+    xmlns="http://javafx.com/javafx/21"
+    xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="controller.UbiChefController"
+    style="-fx-background-color: #FBF7F3;">
+
+    <!-- CABEÇALHO -->
+    <top>
+        <HBox alignment="CENTER_LEFT"
+              prefHeight="115.0"
+              spacing="20.0"
+              style="-fx-background-color: linear-gradient(to right, #3B211A, #A83216);">
+
+            <padding>
+                <Insets top="18.0" right="25.0" bottom="18.0" left="25.0"/>
+            </padding>
+
+            <VBox spacing="4.0">
+                <HBox>
+                    <Label text="▪ Ubi"
+                           style="-fx-font-size: 38px; -fx-font-weight: bold; -fx-text-fill: white;"/>
+                    <Label text="Chef"
+                           style="-fx-font-size: 38px; -fx-font-weight: bold; -fx-text-fill: #F4B400;"/>
+                </HBox>
+
+                <Label text="KDS • Cozinha conectada"
+                       style="-fx-font-size: 15px; -fx-text-fill: #F5E8DF;"/>
+            </VBox>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <!-- Resumo: "3 Pendentes • 2 Em preparo • 2 Prontos" -->
+            <Label fx:id="labelResumo"
+                   text="0 Pendentes  •  0 Em preparo  •  0 Prontos"
+                   style="-fx-background-color: #FFFFFF22; -fx-background-radius: 25; -fx-padding: 12 20; -fx-font-size: 15px; -fx-text-fill: white;"/>
+
+            <Button text="← Atendimento"
+                    onAction="#voltarAtendimento"
+                    style="-fx-background-color: white; -fx-text-fill: #3B211A; -fx-font-size: 14px; -fx-font-weight: bold; -fx-background-radius: 12; -fx-padding: 10 16; -fx-cursor: hand;"/>
+        </HBox>
+    </top>
+
+    <!-- AS TRÊS COLUNAS -->
+    <center>
+        <HBox spacing="18.0">
+
+            <padding>
+                <Insets top="20.0" right="20.0" bottom="10.0" left="20.0"/>
+            </padding>
+
+            <!-- COLUNA 1: PENDENTES (vermelho) -->
+            <VBox HBox.hgrow="ALWAYS" prefWidth="400.0" maxWidth="Infinity"
+                  style="-fx-background-color: white; -fx-background-radius: 16; -fx-border-color: #EAE7E4; -fx-border-radius: 16;">
+
+                <Label fx:id="tituloPendentes"
+                       text="☰  Pendentes (0)"
+                       maxWidth="Infinity"
+                       style="-fx-background-color: #E63946; -fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold; -fx-background-radius: 16 16 0 0; -fx-padding: 14 18;"/>
+
+                <ScrollPane fitToWidth="true" hbarPolicy="NEVER" VBox.vgrow="ALWAYS"
+                            style="-fx-background-color: transparent; -fx-background: transparent;">
+                    <content>
+                        <VBox fx:id="colunaPendentes" spacing="14.0"
+                              style="-fx-padding: 14;"/>
+                    </content>
+                </ScrollPane>
+            </VBox>
+
+            <!-- COLUNA 2: EM PREPARO (amarelo) -->
+            <VBox HBox.hgrow="ALWAYS" prefWidth="400.0" maxWidth="Infinity"
+                  style="-fx-background-color: white; -fx-background-radius: 16; -fx-border-color: #EAE7E4; -fx-border-radius: 16;">
+
+                <Label fx:id="tituloEmPreparo"
+                       text="♨  Em preparo (0)"
+                       maxWidth="Infinity"
+                       style="-fx-background-color: #F4B400; -fx-text-fill: #242328; -fx-font-size: 20px; -fx-font-weight: bold; -fx-background-radius: 16 16 0 0; -fx-padding: 14 18;"/>
+
+                <ScrollPane fitToWidth="true" hbarPolicy="NEVER" VBox.vgrow="ALWAYS"
+                            style="-fx-background-color: transparent; -fx-background: transparent;">
+                    <content>
+                        <VBox fx:id="colunaEmPreparo" spacing="14.0"
+                              style="-fx-padding: 14;"/>
+                    </content>
+                </ScrollPane>
+            </VBox>
+
+            <!-- COLUNA 3: PRONTOS (verde) -->
+            <VBox HBox.hgrow="ALWAYS" prefWidth="400.0" maxWidth="Infinity"
+                  style="-fx-background-color: white; -fx-background-radius: 16; -fx-border-color: #EAE7E4; -fx-border-radius: 16;">
+
+                <Label fx:id="tituloProntos"
+                       text="✓  Prontos (0)"
+                       maxWidth="Infinity"
+                       style="-fx-background-color: #168B50; -fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold; -fx-background-radius: 16 16 0 0; -fx-padding: 14 18;"/>
+
+                <ScrollPane fitToWidth="true" hbarPolicy="NEVER" VBox.vgrow="ALWAYS"
+                            style="-fx-background-color: transparent; -fx-background: transparent;">
+                    <content>
+                        <VBox fx:id="colunaProntos" spacing="14.0"
+                              style="-fx-padding: 14;"/>
+                    </content>
+                </ScrollPane>
+            </VBox>
+        </HBox>
+    </center>
+
+    <!-- RODAPÉ -->
+    <bottom>
+        <HBox alignment="CENTER_LEFT" spacing="14.0"
+              style="-fx-background-color: #E8F6EE; -fx-border-color: #BFE5CF; -fx-border-radius: 14; -fx-background-radius: 14; -fx-padding: 12 18;">
+
+            <BorderPane.margin>
+                <Insets top="0.0" right="20.0" bottom="16.0" left="20.0"/>
+            </BorderPane.margin>
+
+            <VBox spacing="3.0">
+                <Label text="Atualização automática"
+                       style="-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #168B50;"/>
+
+                <Label fx:id="labelUltimaAtualizacao"
+                       text="A tela busca os pedidos no banco a cada 5 segundos."
+                       style="-fx-font-size: 13px; -fx-text-fill: #4F6B5B;"/>
+            </VBox>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Button text="↻  Atualizar agora"
+                    onAction="#carregarPedidos"
+                    style="-fx-background-color: #168B50; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-background-radius: 10; -fx-padding: 9 16; -fx-cursor: hand;"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

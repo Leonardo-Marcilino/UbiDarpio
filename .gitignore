@@ -40,3 +40,7 @@ target/
 # Arquivos temporários
 *.class
 *.log
+
+# Arquivos locais (não sobem para o GitHub)
+.contexto/
+contratoAPI/

@@ -4,6 +4,7 @@ package controller;
 import java.io.File;
 import java.sql.SQLException;
 
+import app.Sessao;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
@@ -43,6 +44,9 @@ public class LoginController {
                 mensagem.setText("E-mail ou senha inválidos.");
                 return;
             }
+
+            // Guarda o usuário logado (o Atendimento usa o id dele no pedido)
+            Sessao.setUsuarioLogado(usuario);
 
             File arquivo = new File("src/view/Produtos.fxml");
 

@@ -16,6 +16,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.UUID;
 
+import app.Navegacao;
 import javafx.concurrent.Task;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
@@ -1092,6 +1093,26 @@ public class ProdutoController {
 
             erro.printStackTrace();
         }
+    }
+
+    // Abre a tela de Atendimento (botão do menu lateral)
+    @FXML
+    public void abrirAtendimento() {
+        Navegacao.abrirTela(
+            listaProdutos,
+            "src/view/Atendimento.fxml",
+            "UbiDarpio - Atendimento"
+        );
+    }
+
+    // Abre a tela da cozinha (botão do menu lateral)
+    @FXML
+    public void abrirUbiChef() {
+        Navegacao.abrirTela(
+            listaProdutos,
+            "src/view/UbiChef.fxml",
+            "UbiChef - Cozinha"
+        );
     }
 
     // Exibe mensagens na tela

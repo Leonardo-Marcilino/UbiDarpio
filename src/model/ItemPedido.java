@@ -11,6 +11,9 @@ public class ItemPedido {
     private int quantidade;
     private BigDecimal precoUnitario;
 
+    // Nome do produto, só para mostrar na tela (não é coluna de itens_pedido)
+    private String nomeProduto;
+
     public ItemPedido() {
     }
 
@@ -61,6 +64,14 @@ public class ItemPedido {
 
     public void setPrecoUnitario(BigDecimal precoUnitario) {
         this.precoUnitario = precoUnitario;
+    }
+
+    public String getNomeProduto() {
+        return nomeProduto;
+    }
+
+    public void setNomeProduto(String nomeProduto) {
+        this.nomeProduto = nomeProduto;
     }
 
     public BigDecimal calcularSubtotal() {
